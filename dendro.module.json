@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "id": "drivers",
+  "repository": "Valeence/Dendro-Composants",
+  "version": "1.0.0",
+  "engine": "win32",
+  "fr": {
+    "title": "Composants",
+    "tag": "Mises à jour des pilotes",
+    "body": "Choisis les pilotes à installer, prépare la mise à jour du BIOS sur carte compatible et consulte ton matériel."
+  },
+  "en": {
+    "title": "Hardware",
+    "tag": "Driver updates",
+    "body": "Choose which drivers to install, prepare BIOS updates on supported boards and explore your hardware."
+  },
+  "tray": [
+    "drivers"
+  ]
+}
